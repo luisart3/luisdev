@@ -15,7 +15,7 @@ import { StackGrid } from "../ui/stack/Stack";
 
 import { SkillsCard } from "./SkillsCard";
 
-import { Tooltip, TooltipCard } from "../ui/tooltip/Tooltip";
+import {  TooltipCard } from "../ui/tooltip/Tooltip";
 import devarteaga from '../../assets/dev_arteaga.svg'
 
 export const BentoMain = () => {
