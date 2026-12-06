@@ -1,8 +1,6 @@
-import { AvatarRoot as Avatar } from "../ui/avatar/Avatar"
 import { motion } from "motion/react";
 import { Map, SMS, Copy, Check } from "../icons/UIIcons";
 import { SocialLinks } from "../ui/social/SocialButton";
-import AvatarImg from "../../assets/luis_avatar.avif"
 
 import { useState } from "react";
 
@@ -11,8 +9,6 @@ import { Tooltip } from "../ui/tooltip/Tooltip";
 
 
 export const UserProfile = () => {
-    //
-    const userHasImage = true;
 
     const [copiedEmail, setcopiedEmail] = useState(false)
    
@@ -36,15 +32,6 @@ export const UserProfile = () => {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }} 
             className="flex flex-col space-y-6 py-8">
-            <Avatar>
-
-                {userHasImage ? (
-                    <Avatar.Image src={AvatarImg} alt="Luis Artega" />
-                ) : (
-                    <Avatar.Fallback>LA</Avatar.Fallback>
-                )}
-                <Avatar.Badge>Dispnible para proyectos</Avatar.Badge>
-            </Avatar>
            
             <motion.div
                 initial={{ x: -30, opacity: 0 }}

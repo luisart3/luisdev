@@ -5,8 +5,7 @@ import {
     Components_token, Typography,
     Cursor, Info, HanTwoTap,
     HandTwoScrollUp, HandTwoScrollDown,
-    MouseIcon, TapScrollUp, TapScrollDown, FingerTap,
-    Plus, Close
+    MouseIcon, TapScrollUp, TapScrollDown, FingerTap, Close
 } from "../icons/UIIcons";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -18,7 +17,6 @@ import { SkillsCard } from "./SkillsCard";
 
 import { Tooltip, TooltipCard } from "../ui/tooltip/Tooltip";
 import devarteaga from '../../assets/dev_arteaga.svg'
-import AvatarImg from '../../assets/luis_avatar.avif'
 
 export const BentoMain = () => {
     const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -81,11 +79,11 @@ export const BentoMain = () => {
                                     className="relative bg-zinc-900 border border-white/10 rounded-3xl -rotate-2 transition duration-300 group-hover:rotate-0 p-4">
                                     <div className="flex flex-col  md:flex-row items-start md:items-center justify-between gap-4 w-full p-2">
                                         <div className="flex flex-col gap-1">
-                                            <h3 className="text-md font-semibold tracking-tight text-purple-600 leading-none select-none">H. Ayuntamiento de Ixcateopan</h3>
-                                            <p className="text-sm text-zinc-400 select-none ">Soporte web y sistemas técnicos</p>
+                                            <h3 className="text-md font-semibold tracking-tight text-purple-600 leading-none select-none">MisDespacho</h3>
+                                            <p className="text-sm text-zinc-400 select-none ">UX/UI Designer</p>
                                         </div>
                                         <div className=" self-start md:self-center">
-                                            <p className="text-xs select-none text-gray-400">2026</p>
+                                            <p className="text-xs select-none text-gray-400">Freelance</p>
                                         </div>
                                     </div>
                                 </div>
@@ -287,39 +285,8 @@ export const BentoMain = () => {
                                         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
                                             
                                             <h2 className="text-lg font-medium mb-4">About</h2>
-                                            <div className="flex flex-col md:flex-row space-x-5">
-                                                <div className="flex flex-col space-y-2 justify-center items-center">
-
-                                                    <div className=" relative w-fit ">
-
-                                                        <motion.div
-                                                            whileHover={{ scale: 1.05, rotate: 0 }}
-                                                            transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                                                            className=" w-30 h-30 overflow-hidden rounded-4xl border-2 border-white/20  rotate-6 ">
-                                                            <img src={AvatarImg} className="h-full w-full object-cover select-none" alt="Avatar" />
-                                                        </motion.div>
-                                                        <motion.div
-                                                            initial={{ scale: 0 }}
-                                                            animate={{ scale: 1 }}
-                                                            whileHover={{ scale: 1.2 }}
-                                                            whileTap={{ scale: 0.9 }}
-                                                            className="absolute inset bottom-0 right-0 z-20 "
-                                                        >
-                                                            <Tooltip text="Sígueme en GitHub">
-                                                            <a
-                                                                href="https://github.com/luisart3"
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                className="flex items-center justify-center w-8 h-8 rounded-full bg-purple-800 border border-purple-950 text-white shadow-lg hover:bg-purple-500 transition-colors"
-                                                            >
-                                                                <Plus className=" size-5" />
-                                                                <span className="absolute inset-0 rounded-full bg-purple-600 animate-ping opacity-25 -z-10" />
-                                                            </a>
-                                                            </Tooltip>
-                                                        </motion.div>
-                                                    </div>
-                                                    <p className="text-lg  text-center font-semibold text-gray-100">Luis Artega</p>
-                                                </div>
+                                            <div className="flex flex-col space-x-5">
+                                                
                                                 <div className="flex flex-col space-y-3">
                                                     <p className="text-base text-gray-400 leading-relaxed">
                                                         Soy <span className="text-purple-500 font-medium">desarrollador Frontend</span>  con enfoque en <span className=" text-purple-500 font-medium">UI y mentalidad UX. </span>
